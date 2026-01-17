@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Al Sayed Uddin</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: #ffffff;
+            padding: 20px;
+        }
+
+        h1, h2 {
+            color: #0a4d8c;
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #0a4d8c;
+            padding-bottom: 10px;
+        }
+
+        .header h1 {
+            margin: 0;
+        }
+
+        .section {
+            margin-top: 20px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        .info p {
+            margin: 5px 0;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 14px;
+            color: gray;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <div class="header">
+        <h1>Al Sayed Uddin</h1>
+        <p>CSE Student | Premier University, Chittagong</p>
+    </div>
+
+    <!-- Personal Information -->
+    <div class="section info">
+        <h2>Personal Information</h2>
+        <p><strong>University:</strong> Premier University, Chittagong</p>
+        <p><strong>Department:</strong> Computer Science & Engineering (CSE)</p>
+        <p><strong>Phone:</strong> 01889746706</p>
+        <p><strong>Email:</strong> your@email.com</p>
+        <p><strong>Address:</strong> Chittagong, Bangladesh</p>
+    </div>
+
+    <!-- Education -->
+    <div class="section">
+        <h2>Education</h2>
+        <ul>
+            <li>
+                <strong>BSc in Computer Science & Engineering</strong><br>
+                Premier University, Chittagong<br>
+                <em>Running</em>
+            </li>
+            <li>
+                <strong>Higher Secondary Certificate (HSC)</strong><br>
+                GPA: 4.00
+            </li>
+            <li>
+                <strong>Secondary School Certificate (SSC)</strong><br>
+                GPA: 4.61
+            </li>
+        </ul>
+    </div>
+
+    <!-- Skills -->
+    <div class="section">
+        <h2>Skills</h2>
+        <ul>
+            <li>Programming: C, C++, Basic Python</li>
+            <li>Web Development: HTML, CSS</li>
+            <li>Problem Solving</li>
+            <li>Teamwork & Communication</li>
+        </ul>
+    </div>
+
+    <!-- Interests -->
+    <div class="section">
+        <h2>Interests</h2>
+        <ul>
+            <li>Robotics</li>
+            <li>Coding & Software Development</li>
+            <li>Web Development</li>
+            <li>Football & Cricket</li>
+            <li>Project Development</li>
+        </ul>
+    </div>
+
+    <!-- Projects -->
+    <div class="section">
+        <h2>Projects</h2>
+        <ul>
+            <li>Simple HTML & CSS Website</li>
+            <li>Basic Programming Projects using C</li>
+            <li>University Academic Projects</li>
+        </ul>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        © 2026 | Al Sayed Uddin
+    </footer>
+
+</div>
+
+</body>
+</html>
